@@ -3,7 +3,8 @@
 An interactive Power BI dashboard built on a dummy supermarket sales dataset (5,053 transactions, 2024, 3 branches, 6 product lines). The aim is to show what Power BI does that a spreadsheet can't: linked visuals, shared filters, a slide-out filter panel, and visuals that change what they show on demand.
 
 > The data is dummy data and the project is a demo, not a real analysis.
-
+> Source: [Supermarket Sales](https://www.kaggle.com/datasets/hanif13/supermarket-sales/data), used here as dummy data for demonstration.
+> 
 ## Overview
 
 KPI cards and the main charts. A metric switcher at the top changes the monthly trend and the product line chart between Total Sales, Total Quantity and Transactions.
